@@ -63,19 +63,19 @@ Four visualizations were developed to compare casual riders and annual members.
 
 ### 1. Monthly Ride Volume
 
-![Monthly Ride Volume](Visualizations/Bike-Type Preferences by Rider Type.png)
+![Monthly Ride Volume by Rider Type](./Visualizations/Monthly%20Ride%20Volume%20by%20Rider%20Type.png)
 
 ### 2. Weekly Usage Patterns
 
-![Weekly Usage Patterns](visualizations/Weekly%20Ride%20Distribution%20by%20Rider%20Type.png)
+![Weekly Ride Distribution by Rider Type](./Visualizations/Weekly%20Ride%20Distribution%20by%20Rider%20Type.png)
 
 ### 3. Ride Duration
 
-![Ride Duration](visualizations/Mean%20and%20Median%20Ride%20Duration%20by%20Rider%20Type.png)
+![Mean and Median Ride Duration by Rider Type](./Visualizations/Mean%20and%20Median%20Ride%20Duration%20by%20Rider%20Type.png)
 
 ### 4. Bike-Type Preferences
 
-![Bike-Type Preferences](visualizations/Bike-Type%20Preferences%20by%20Rider%20Type.png)
+![Bike-Type Preferences by Rider Type](./Visualizations/Bike-Type%20Preferences%20by%20Rider%20Type.png)
 
 ## Key Findings
 
